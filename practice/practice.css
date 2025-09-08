@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.head {
+    background-color: rgb(17, 93, 235);
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1%;
+}
+
+.image {
+    display: flex;
+    flex-direction: row;
+    margin-top: 1.5%;
+    margin-left: 5%;
+}
+
+.image img {
+    height: 40px;
+    width: 45%;
+}
+
+.image h3 {
+    color: rgb(255, 255, 255);
+    font-family: fantasy;
+    font-size: 1.7rem;
+    margin-top: 2%;
+}
+
+.search {
+    margin-top: 2%;
+    margin-left: -20%;
+}
+
+.search input {
+    height: 20px;
+    width: 180%;
+}
+
+.become {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    margin-top: 2%;
+}
+
+.become p {
+    color: white;
+    margin-left: -80%;
+    font-size: 0.9rem;
+    margin-top: 2%;
+}
+
+.become img {
+    height: 15px;
+    width: 10%;
+    margin-left: 10%;
+    margin-top: 2%;
+}
+
+.become button {
+    height: 33px;
+    width: 38%;
+    border-radius: 30px;
+    background-color: rgb(255, 111, 0);
+    color: white;
+    border: none;
+    margin-top: -4%;
+    font-weight: bolder;
+    font-size: 0.8rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.fa-cart-shopping {
+    height: 30px;
+    width: 40%;
+    color: white;
+    margin-top: 2%;
+}
+
+.first {
+    margin-top: 2%;
+    margin-bottom: 2%;
+    align-items: center;
+    text-align: center;
+}
+
+.first select {
+    border: none;
+}
+
+.one {
+    background-color: rgb(235, 235, 235);
+    padding: 5%;
+}
+
+.one img {
+    height: 340px;
+    width: 20%;
+    margin-left: 63%;
+    margin-top: -6%;
+}
+
+.onee p {
+    color: rgb(10, 126, 234);
+    margin-left: 16%;
+    margin-top: -22%;
+    margin-bottom: 1%;
+    font-size: 1.5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+    
+}
+
+.onee h2 {
+    margin-left: 16%;
+    margin-bottom: 3%;
+    font-size: 2.2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(35, 33, 33);
+}
+
+.onee span {
+    margin-left: 16%;
+    border: 2px solid rgb(10, 126, 234);
+    color: rgb(10, 126, 234);
+    padding: 1.2%;
+    font-size: 0.7rem;
+    border-radius: 4px;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
