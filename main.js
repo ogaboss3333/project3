@@ -41,7 +41,8 @@
 // Non-primitive datatype can be assessed by refrences, in refrence to get a value eg. array, object
 // array are variables with more than one value.
 // Object are collection of key value pairs. 
-// 
+// Loop method: this is used to through array or object and bring out what is stored there. 
+// we have the four loop: this is the old way of going through array or object.
 // 
 //
 //
@@ -953,6 +954,13 @@ console.log(Object.keys(person))
 // to display all the values of object eg
 console.log(Object.values(person))
 
+// delete operator eg.
+let laptop = {
+    brand: "Dell",
+    price : 800
+}
+delete laptop.price
+console.log(laptop)
 
 // concatenation in variable: this is to combine two or more variable or string together to one eg.
 // (this is the old way)
@@ -963,3 +971,12 @@ console.log("my life" + " " + airtel +"-" + mtn)
 // this is the new way called template literals eg.
 let glo = `my life ${airtel}-${mtn}`
 console.log(glo)
+
+// for loop method: this is the old way of going through array or object eg.
+let fruitt = ["apple", "banana", "orange", "watermelon"]
+console.log(fruitt)
+
+// expression is the first logic
+for(let i = 0; i < fruitt.length; i++){
+    console.log(fruitt[i])
+}
