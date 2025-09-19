@@ -487,3 +487,177 @@ let usernames = "jude"
 let surnames = usernames === "victor"? "hello victor":  
                usernames === "jude"? "hello jude": "hello user"
 console.log(surnames)
+
+///////////// Task 2 ////////////////
+//Question 1
+let person = {
+    name: "victor",
+    age: 25
+}
+console.log(person.age)
+
+//Question 2
+console.log(person.name = "mike")
+
+//Question 3
+delete person.age
+console.log(person)
+
+//Question 4
+console.log(Object.keys(person))
+
+//Question 5
+console.log(Object.values(person))
+
+//Question 6
+let combine = "my life"
+let join = "line"
+let both = combine + " " + join
+console.log(both)
+
+//Question 7
+let joinBoth = `${combine} ${join}`
+console.log(joinBoth)
+
+//Question 8
+let name = "Victor"
+console.log(`Hello, my name is ${name}`)
+
+//Question 9
+let numS = [1, 2, 3, 4, 5]
+for(let i = 0; i < numS.length; i++){
+    console.log(numS[i])
+}
+
+//Question 10
+let fruitz = ["apple", "banana", "orange"]
+for(let i = 0; i < fruitz.length; i++){
+    console.log(fruitz[i])
+}
+
+//Question 11
+for(let i = 0; i < fruitz.length; i++){
+    if(fruitz[i] === "orange"){
+        fruitz.splice(i, 1)
+    }
+}
+console.log(fruitz)
+
+//Question 12
+let numbA = [1, 2, 3, 4, 5]
+let numbB = []
+for(let i = 0; i < numbA.length; i++){
+    numbB.push(numbA[i] * 2)
+}
+console.log(numbB)
+
+//Question 13
+let nummA = [2, 4, 6, 8, 10]
+let nummB = []
+for(let i = 0; i < nummA.length; i++){
+    if(nummA[i] > 5){
+        nummB.push(nummA[i])
+    }
+}
+console.log(nummB)
+
+//Question 14
+let arr = [1, 3, 5]
+for(let i = 0; i < arr.length; i++){
+    arr[i] = arr[i] * 2
+}
+console.log(arr)
+
+//Question 15
+let namez = ["victor", "elvis", "osita"]
+let sur = false
+for(let i = 0; i < namez.length; i++){
+    if(namez[i] === "mike"){
+        sur = true;
+        break;
+    }
+}
+console.log(sur)
+
+//Question 16
+let numE = [10, 20, 30]
+numE.forEach((num)=>{
+    console.log(num)
+})
+
+//Question 17
+let are = [1, 2, 3, 4]
+let arra = []
+are.forEach((at)=>{
+    if(at > 2){
+        arra.push(at)
+    }
+})
+console.log(arra)
+
+//Question 18
+let namess = ["victor", "elvis"]
+let nameA = []
+namess.forEach((ok)=>{
+    nameA.push(ok.toUpperCase())
+})
+console.log(nameA)
+
+//Question 19
+let numH = [2, 4]
+let numHH = numH.map((cc)=>{
+    return cc * 2
+})
+console.log(numHH)
+
+//Question 20
+let animals = ["dog", "cat"]
+let ani = animals.map((aa)=>{
+    return aa.toUpperCase()
+})
+console.log(ani)
+
+//Question 21
+let numI = [-2, -1, 0, 1, 2]
+let numII = numI.map(to => to > 0)
+console.log(numII)
+
+//Question 22
+let disp = [{
+    name: "Victor",
+    age: 25
+}]
+let agee = disp.map((bb)=>{
+    return `Hello my name is ${bb.name} and my age is ${bb.age}`
+})
+console.log(agee)
+
+//Question 23
+let numb0 = [2, 4, 6, 8]
+let numb00 = numb0.filter((dd)=>{
+    return dd > 4
+})
+console.log(numb00)
+
+//Question 24
+let numA1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+let evens = numA1.filter((eve)=>{
+    return eve % 2 === 0
+})
+console.log(evens)
+
+//Question 25
+let persons = [
+    {
+        name: "Victor",
+        age: 28
+    },
+    {
+        name: "Elvis",
+        age: 20
+    }
+]
+let personz = persons.filter((ff)=>{
+    return ff.age > 25
+})
+console.log(personz)

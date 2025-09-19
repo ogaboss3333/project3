@@ -43,9 +43,9 @@
 // Object are collection of key value pairs. 
 // Loop method: this is used to through array or object and bring out what is stored there. 
 // we have the four loop: this is the old way of going through array or object.
-// 
-//
-//
+// es6 means (2016) this is the new way or updated way of writing array or object
+// Map loop method: This give us a copy or clone of the existing array or object
+// Filter method: This is to filter information or data in array or object
 //
 //
 //
@@ -980,3 +980,219 @@ console.log(fruitt)
 for(let i = 0; i < fruitt.length; i++){
     console.log(fruitt[i])
 }
+
+// to filter an array or object based on the index eg:
+for(let i = 0; i < fruitt.length; i++){
+    if(fruitt[i] === "orange"){
+        fruitt.splice(i, 1)
+    }
+}
+console.log(fruitt)
+
+// adding new items to an empty array or object eg.
+let numm = [1, 2, 3, 4, 5]
+let double = []
+for(let i = 0; i < numm.length; i++){
+    double.push(numm[i] * 2)
+}
+console.log(double)
+
+// to remove item from an array or object eg.
+let numm1 = [2, 4, 6, 8, 10]
+let big = []
+for(let i = 0; i < numm1.length; i++){
+    if(numm1[i] > 5){
+        big.push(numm1[i])
+    }
+}
+console.log(big)
+
+// to update item directly in array or object eg.
+let numF = [1, 3, 5, 7, 9]
+for(let i = 0; i < numm.length; i++){
+    numF[i] = numF[i] + 2
+} 
+console.log(numF)
+
+// to search if a value exists in array or object eg.
+let numG = ["victor", "elvis", "osita"]
+let find = false
+for(let i = 0; i < numG.length; i++){
+    if(numG[i] === "mike"){
+        find = true;
+        break;
+    }
+}
+console.log(find)
+
+// to change small letters to capital letters in array or object eg.
+let numH = []
+for(let i = 0; i < numG.length; i++){
+    numH.push(numG[i].toUpperCase())
+}
+console.log(numH)
+
+//  foreach loop: this is the new way to go through array or object eg.
+let numI = [10, 20, 30, 40, 50]
+numI.forEach((name)=>{
+    console.log(name)
+})
+
+// to remove item from array or object using foreach (new way) eg.
+let numJ = [1, 2, 3, 4, 5]
+let numK = []
+numJ.forEach((update)=>{
+    if(update > 2){
+        numK.push(update)
+    }
+})
+console.log(numK)
+
+
+let numGG = ["victor", "elvis", "osita"]
+let finds = false
+numGG.forEach((names)=>{
+    if(names === "victor"){
+        finds = true;
+    }
+})
+console.log(finds)
+
+let numL = []
+numGG.forEach((check)=>{
+    numL.push(check.toUpperCase())
+})
+console.log(numL)
+
+// Map loop method eg. this is the preferred method not foreach (complete structure)
+let nummA = [2, 4, 6, 8, 10]
+let nummC = nummA.map((a)=>{
+    return a * 3
+})
+console.log(nummC)
+
+// Map loop short structure
+nummC = nummA.map(a => a * 5)
+console.log(nummC)
+
+let animals = ["cat", "dog", "rabbit"]
+let animal1 = animals.map(z => `i like ${z}`)
+console.log("i am a cat, my name is victor", animal1)
+
+// to display value greater than 0 in array or object eg.
+let nummB = [-2, -1, 0, 1, 2]
+let nummZ = nummB.map(a => a > 0)
+console.log(nummZ)
+
+let animall = animals.map(z => z.toUpperCase())
+console.log(animall)
+
+let vary = [
+    {
+        name: "victor",
+        age: 25,
+
+    },
+    {
+        name: "elvis",
+        age: 27
+    },
+    {
+        name: "osita",
+        age: 20
+    }
+]
+let varry = vary.map(a => `hello my name is ${a.name} my age is ${a.age}`)
+console.log("lets have it", varry)
+
+// filter method eg.
+let numba = [2, 4, 6, 8, 10]
+let numba1 = numba.filter((az)=>{
+    return az > 4
+}
+)
+console.log(numba1)
+
+// how to display even number using filter method eg.
+let numBB = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+let numba2 = numBB.filter((cc)=>{
+    return cc % 2 === 0
+})
+console.log(numba2)
+
+// how to display the length of a value in array or object eg.
+let fruii = ["banana", "apple", "orange", "guava", "egg", "corn"]
+let fruitt1 = fruii.filter((fruit)=>{
+    return fruit.length > 5
+})
+console.log(fruitt1)
+
+// pratical example for cleaning up data
+let data = [1, 2, 3, 4, 5, undefined]
+console.log(data)
+
+// data[5] = 6
+// console.log(data)
+
+
+let datas = data.filter((item)=>{
+    return item != undefined
+})
+console.log(datas)
+
+// how to use the includes method to check for a word in list of array or object
+let namez = ["victor", "osita", "mike"]
+let search = "e"
+let go = namez.filter((name1)=>{
+    return name1.includes(search)
+})
+console.log(go)
+
+let country = ["USA", "China", "Canada", "Nigeria"]
+let country1 = "c"
+let contry = country.filter((nation)=>{
+    return nation.toLowerCase().startsWith(country1.toLowerCase())
+})
+console.log(contry)
+
+// to display a particular value in array and object combined
+let persons = [
+    { name: "victor",
+      age: 28,
+      job: "software dev",
+      sex: "male",
+      state: "lagos"
+    },
+    {
+      name: "elvis",
+      age: 25,
+      job: "web designer",
+      sex: "male",
+      state: "enugu"
+    },
+    {
+      name: "osita",
+      age: 20,
+      job: "graphics designer",
+      sex: "male",
+      state: "enugu"
+    },
+    {
+      name: "mike",
+      age: 30,
+      job: "fx trader",
+      sex: "male",
+      state: "benin"
+    },
+    {
+      name: "jude",
+      age: 24,
+      job: "influencer",
+      sex: "male",
+      state: "rivers"
+    },
+]
+let abc = persons.filter((dis)=>{
+    return dis.age > 25
+})
+console.log(abc)
