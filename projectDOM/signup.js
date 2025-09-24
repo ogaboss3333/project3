@@ -51,7 +51,7 @@ if(!pass.value.trim() || pass.value.length < 8){
 
 if(isValid){
     alert("form fill successful")
-    window.location.href = "proj.html"
+    window.location.href = "login.html"
 }
 })
 
@@ -77,11 +77,11 @@ pass.style.borderRadius = "5px"
 pass.style.border = "1px solid black"
 
 hi.style.border = "none"
-hi.style.marginLeft = "-7%"
+hi.style.marginLeft = "-36px"
 hi.style.backgroundColor = "white"
 
 but.style.height = "35px"
-but.style.width = "61%"
+but.style.width = "60%"
 but.style.borderRadius = "5px"
 but.style.border = "1px solid black"
 but.style.color = "white"
